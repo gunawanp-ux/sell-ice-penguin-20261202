@@ -6,7 +6,7 @@ Writes the one-line pitch to /output/entry.txt.
 
 import os
 
-ENTRY = "One pebble buys this hand-cut glacier cube \u2014 your own private iceberg, neighbours not included, and every penguin in the colony will waddle past twice just to look."
+ENTRY = "Sir, I know you live on ice \u2014 but this cube is hand-cut glacier, vintage ten thousand years, and the whole colony will waddle past twice just to look at it."
 
 LIMIT = 199
 
